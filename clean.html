@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>各个角度弹射集成 · 干净播放器 · 深蓝铸剑</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{min-height:100%}
+  body{
+    background:#05070c;color:#e9f3ff;
+    font:16px/1.6 "HarmonyOS Sans SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    display:flex;flex-direction:column;align-items:center;
+    padding:clamp(16px,4vh,48px) clamp(16px,4vw,48px);gap:clamp(12px,2.4vh,24px);
+  }
+  .head{width:min(96vw,1600px);display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .head h1{font-size:clamp(18px,2.2vw,28px);font-weight:600}
+  .head .meta{color:#7c8ba3;font-size:clamp(12px,1.1vw,14px);letter-spacing:.08em;
+    font-family:"Bahnschrift",Consolas,monospace}
+  .stage{
+    position:relative;width:min(96vw,1600px);aspect-ratio:16/9;
+    background:#000;border-radius:10px;overflow:hidden;
+    box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.07);
+  }
+  .stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+  .foot{width:min(96vw,1600px);display:flex;justify-content:space-between;align-items:center;
+    gap:16px;flex-wrap:wrap;color:#7c8ba3;font-size:clamp(12px,1.05vw,14px)}
+  .foot b{color:#e9f3ff;font-weight:600}
+  .foot a{color:#7fe0ee;text-decoration:none;border-bottom:1px solid rgba(127,224,238,.35)}
+  .tip{width:min(96vw,1600px);color:#4d5c73;font-size:12px;letter-spacing:.06em}
+</style>
+</head>
+<body>
+
+  <header class="head">
+    <h1>各个角度弹射集成</h1>
+    <div class="meta">8s · 雕镂风雨 · BV1HBNi6QEWz</div>
+  </header>
+
+  <div class="stage">
+    <!-- 干净内核：无 logo / 关注 / 点赞数 / 「进入B站」浮层，autoplay=0 -->
+    <iframe
+      src="https://www.bilibili.com/blackboard/html5mobileplayer.html?bvid=BV1HBNi6QEWz&page=1&danmaku=0&high_quality=1&autoplay=0"
+      title="各个角度弹射集成"
+      scrolling="no"
+      border="0"
+      frameborder="no"
+      allowfullscreen="true"
+      allow="fullscreen"
+      referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+
+  <div class="foot">
+    <span><b>深蓝铸剑</b> · 电磁弹射航母仿真模型与可视化科普交互平台</span>
+    <a href="https://www.bilibili.com/video/BV1HBNi6QEWz/" target="_blank" rel="noopener">在 B站 打开 ↗</a>
+  </div>
+
+  <p class="tip">干净内核 · 已禁用自动播放 · 点画面播放</p>
+
+</body>
+</html>
